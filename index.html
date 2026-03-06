@@ -1,0 +1,478 @@
+ <!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <title>Boda Cristina y Pablo Jesús</title>
+  
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="./assets/img/favicon.png">
+<link rel="apple-touch-icon" href="./assets/img/favicon.png">
+<link rel="icon" href="/assets/img/favicon.png">
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- HERO / PORTADA -->
+  <header class="hero" id="top">
+    <!-- Si quieres vídeo, descomenta y mete hero.mp4 en assets/video -->
+    <!--
+    <video class="hero-media hero-parallax" autoplay muted loop playsinline>
+      <source src="./assets/video/hero.mp4" type="video/mp4" />
+    </video>
+    -->
+
+    <!-- Fondo elegante si no hay vídeo -->
+    <div class="hero-media hero-fallback hero-parallax" aria-hidden="true"></div>
+
+    <div class="hero-overlay">
+      <p class="eyebrow hero-in">Nos casamos</p>
+
+      <h1 class="title hero-in">Cristina &amp; Pablo Jesús</h1>
+      <p class="date hero-in">27 · 06 · 2026</p>
+
+      <p class="hero-quote hero-in">LA SUERTE DE COINCIDIR Y LA MAGIA DE CONECTAR</p>
+
+      <div class="hero-actions hero-in">
+        <a class="cta" href="#rsvp">Confirmar asistencia</a>
+        <a class="cta secondary" href="#info">Ver detalles</a>
+      </div>
+    </div>
+
+    <a class="scroll-hint" href="#historia" aria-label="Bajar">↓</a>
+  </header>
+
+  <main>
+    <!-- HISTORIA -->
+    <section id="historia" class="section reveal">
+      <div class="notice-card">
+        <h2 class="notice-title">
+          ¡NOS CASAMOS!
+          <span class="title-decor" aria-hidden="true">
+            <svg class="decor-svg" viewBox="0 0 24 24">
+              <path d="M7.5 14a3.5 3.5 0 1 0 0 .01z"/>
+              <path d="M14.5 10a3.5 3.5 0 1 0 0 .01z"/>
+              <path d="M9.8 12.6l3-3"/>
+            </svg>
+          </span>
+        </h2>
+
+        <p class="notice-text">
+          Hay momentos que son mejores si son compartidos,<br>
+          por eso no podemos imaginar este día sin todos vosotros.
+        </p>
+
+        <p class="notice-text">
+          Solo os pedimos una cosa: que no os dejéis las risas en casa<br>
+          y, sobre todo, las ganas de bailar y disfrutar a lo grande.
+        </p>
+
+        <p class="notice-text">
+          Ahora sí… <span class="notice-highlight">¡COMIENZA LA CUENTA ATRÁS!</span><br><br>
+          Nos vemos pronto.<br>
+          Con todo nuestro cariño, Cristina y Pablo Jesús.
+        </p>
+      </div>
+    </section>
+
+    <!-- CUENTA ATRÁS -->
+    <section id="cuenta-atras" class="section reveal">
+      <div class="countdown-ill" aria-label="Cuenta atrás">
+        <p class="countdown-script">Cuenta atrás</p>
+
+        <!-- FOTO A TODO EL ANCHO -->
+        <div class="countdown-photo-wrap">
+          <img src="./assets/img/cuentaatras.jpeg" alt="Basílica de Nuestra Señora del Prado" class="countdown-photo">
+        </div>
+
+        <div class="countdown-content">
+          <div class="countdown-date" aria-hidden="true">
+            <span>27</span>
+            <span>06</span>
+            <span>26</span>
+          </div>
+
+          <div class="countdown-band">
+            <div class="band-item">
+              <span class="band-num" id="cd-days">--</span>
+              <span class="band-label">DÍAS</span>
+            </div>
+
+            <div class="band-sep" aria-hidden="true"></div>
+
+            <div class="band-item">
+              <span class="band-num" id="cd-hours">--</span>
+              <span class="band-label">HORAS</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="cd-note" id="cd-note" aria-live="polite"></p>
+      </div>
+    </section>
+
+   <!-- DÓNDE Y CUÁNDO -->
+<section id="info" class="section reveal">
+  <h2 class="section-title">Dónde y cuándo</h2>
+  <p class="section-subtitle">Ceremonia y celebración</p>
+
+  <div class="places">
+
+    <!-- CEREMONIA -->
+    <article class="place-card">
+      <div class="place-media">
+        <img src="./assets/img/basilica2.jpg" alt="Basílica de Nuestra Señora del Prado">
+      </div>
+
+      <div class="place-body">
+        <span class="place-eyebrow">Ceremonia</span>
+        <h3 class="place-title"> Basílica Del Prado</h3>
+        <p class="place-meta">Talavera de la Reina (Toledo)</p>
+
+        <div class="place-address">
+          Av. Extremadura, s/n<br>
+          45600 Talavera de la Reina, Toledo
+        </div>
+
+        <a
+          class="place-map-btn"
+          href="https://maps.app.goo.gl/aDWKaZA91hzKiBaz9?g_st=iw"
+          target="_blank"
+          rel="noopener"
+        >
+          Abrir en Google Maps
+        </a>
+      </div>
+    </article>
+
+    <!-- CELEBRACIÓN -->
+    <article class="place-card">
+      <div class="place-media">
+        <img src="./assets/img/finca.jpg" alt="Finca Nüa - Carlos Maldonado">
+      </div>
+
+      <div class="place-body">
+        <span class="place-eyebrow">Celebración</span>
+        <h3 class="place-title">Finca Nüa — Carlos Maldonado</h3>
+
+        <div class="place-address">
+          Av. de Miramar, s/n<br>
+          Urb. Serranillos Playa<br>
+          45646 · Toledo
+        </div>
+
+        <a
+          class="place-map-btn"
+          href="https://maps.app.goo.gl/KzgXDiSqddmUXJsG9?g_st=iw"
+          target="_blank"
+          rel="noopener"
+        >
+          Abrir en Google Maps
+        </a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+    <!-- ITINERARIO -->
+    <section id="itinerario" class="section reveal">
+      <div class="it-card">
+        <h2 class="section-title it-title">Itinerario</h2>
+        <p class="section-text it-sub">Todo irá fluyendo… y tú solo vienes a disfrutar 💙</p>
+
+        <div class="it-timeline">
+          <div class="it-item">
+            <div class="it-time">18:30</div>
+
+            <div class="it-mid" aria-hidden="true">
+              <span class="it-dot">
+                <!-- Anillos -->
+                <svg viewBox="0 0 24 24">
+                  <path d="M7.5 14a3.5 3.5 0 1 0 0 .01z"/>
+                  <path d="M14.5 10a3.5 3.5 0 1 0 0 .01z"/>
+                  <path d="M9.8 12.6l3-3"/>
+                </svg>
+              </span>
+            </div>
+
+            <div class="it-desc">
+              <strong>Ceremonia</strong>
+              <div class="muted">Basílica de Nuestra Señora del Prado</div>
+            </div>
+          </div>
+
+          <div class="it-item">
+            <div class="it-time">20:00</div>
+
+            <div class="it-mid" aria-hidden="true">
+              <span class="it-dot">
+                <!-- Cóctel -->
+                <svg viewBox="0 0 24 24">
+                  <path d="M6 3h5v3a3 3 0 0 1-3 3"/>
+                  <path d="M13 3h5v3a3 3 0 0 1-3 3"/>
+                  <path d="M8.5 9v6"/>
+                  <path d="M15.5 9v6"/>
+                  <path d="M6 18h12"/>
+                </svg>
+              </span>
+            </div>
+
+            <div class="it-desc">
+              <strong>Cóctel</strong>
+              <div class="muted">Aperitivos, fotos y brindis</div>
+            </div>
+          </div>
+
+          <div class="it-item">
+            <div class="it-time">22:00</div>
+
+            <div class="it-mid" aria-hidden="true">
+              <span class="it-dot">
+                <!-- Cena -->
+                <svg viewBox="0 0 24 24">
+                  <circle cx="9" cy="12" r="3.5"/>
+                  <path d="M14 4v16"/>
+                  <path d="M17 4v6"/>
+                  <path d="M17 10v10"/>
+                </svg>
+              </span>
+            </div>
+
+            <div class="it-desc">
+              <strong>Cena</strong>
+              <div class="muted">Salón principal</div>
+            </div>
+          </div>
+
+          <div class="it-item">
+            <div class="it-time">00:00</div>
+
+            <div class="it-mid" aria-hidden="true">
+              <span class="it-dot">
+                <!-- Fiesta -->
+                <svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="5"/>
+                  <circle cx="12" cy="12" r="1.5"/>
+                  <path d="M18 6l1-1"/>
+                  <path d="M6 18l-1 1"/>
+                </svg>
+              </span>
+            </div>
+
+            <div class="it-desc">
+              <strong>Fiesta</strong>
+              <div class="muted">Baile y barra libre</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BARES -->
+   <section id="bares" class="section reveal">
+  <div class="info-card">
+    <p class="info-script">Información</p>
+    <h2 class="info-title">Bares</h2>
+
+    <p class="info-text">
+      Sí, sí como lees “Bares”.<br>
+      Conocemos bien a nuestros invitados y sabemos que a algunos no les va eso de quedarse a la misa.
+    </p>
+
+    <p class="info-text">
+      Por eso, antes de que os perdáis, os facilitamos los bares más cercanos a la Basílica.
+    </p>
+
+    <div class="info-accordion">
+      <!-- BAR 1 -->
+      <details class="info-item">
+        <summary class="info-summary">
+          <span>Diverxa</span>
+          <span class="info-arrow" aria-hidden="true">⌄</span>
+        </summary>
+        <div class="info-panel">
+          <a
+            href="https://maps.app.goo.gl/je2LBeo1DCdvAaEr9?g_st=iw"
+            class="info-link"
+            target="_blank"
+            rel="noopener"
+          >
+            Ver en Google Maps
+          </a>
+        </div>
+      </details>
+
+      <!-- BAR 2 -->
+      <details class="info-item">
+        <summary class="info-summary">
+          <span>La Alcaparra</span>
+          <span class="info-arrow" aria-hidden="true">⌄</span>
+        </summary>
+        <div class="info-panel">
+          <a
+            href="https://maps.app.goo.gl/7Fb6nhgsTjVGxbb98?g_st=iw"
+            class="info-link"
+            target="_blank"
+            rel="noopener"
+          >
+            Ver en Google Maps
+          </a>
+        </div>
+      </details>
+    </div>
+
+    <p class="info-footer">
+      ¡Por favor, tomaros una a nuestra salud! 🍻
+    </p>
+
+    <div class="info-icon" aria-hidden="true">
+      <svg viewBox="0 0 64 64">
+        <path d="M14 10h18v34a9 9 0 0 1-18 0z"/>
+        <path d="M32 16h6a8 8 0 0 1 0 16h-6"/>
+        <path d="M18 6h10"/>
+        <path d="M40 18h6a6 6 0 0 1 0 12h-6"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+
+    <!-- AUTOBUSES -->
+    <section id="bus" class="section reveal section-alt">
+      <h2 class="section-title">Autobuses</h2>
+      <p class="section-text">
+        Para que no os preocupéis por el coche, habrá autobuses de ida y vuelta.
+      </p>
+
+      <div class="bus-grid">
+        <div class="bus-card">
+          <h3 class="bus-title">Horarios Torrijos - Talavera</h3>
+          <ul class="bus-list">
+            <li><span class="bus-time">17:00</span><span class="bus-desc">Salida para Talavera (Estación de autobuses)</span></li>
+            <li><span class="bus-time">19:30</span><span class="bus-desc">Salida para la finca (Puerta de la Basílica)</span></li>
+            <li><span class="bus-time">02:00</span><span class="bus-desc">Salida primer bus para Torrijos</span></li>
+            <li><span class="bus-time">06:00</span><span class="bus-desc">Salida último bus para Torrijos</span></li>
+          </ul>
+        </div>
+
+        <div class="bus-card">
+          <h3 class="bus-title">Horarios Talavera</h3>
+          <ul class="bus-list">
+            <li><span class="bus-time">19:30</span><span class="bus-desc">Salida para la finca (Puerta de la Basílica)</span></li>
+            <li><span class="bus-time">02:00</span><span class="bus-desc">Salida primer bus para Talavera</span></li>
+            <li><span class="bus-time">06:00</span><span class="bus-desc">Salida último bus para Talavera</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="bus-illustration" aria-hidden="true">
+        <svg viewBox="0 0 120 70">
+          <path d="M18 46V26c0-8 6-14 14-14h50c10 0 18 8 18 18v16" />
+          <path d="M18 46h86c4 0 7 3 7 7v3H11v-3c0-4 3-7 7-7z" />
+          <path d="M34 18h18v16H30V22c0-2 2-4 4-4z" />
+          <path d="M58 18h18c2 0 4 2 4 4v12H58z" />
+          <path d="M86 20h10c2 0 4 2 4 4v14H86z" />
+          <path d="M18 40h6" />
+          <path d="M96 40h6" />
+          <circle cx="34" cy="56" r="7" />
+          <circle cx="34" cy="56" r="2" />
+          <circle cx="86" cy="56" r="7" />
+          <circle cx="86" cy="56" r="2" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- RSVP -->
+    <section id="rsvp" class="section reveal">
+      <div class="rsvp-card">
+        <p class="rsvp-script">¿Nos confirmas?</p>
+
+        <p class="rsvp-text">
+          Queremos que disfrutes mucho de este gran día, para ello necesitamos que nos respondas
+          a un breve cuestionario. Pincha en el siguiente enlace para acceder a él.
+        </p>
+
+        <a class="rsvp-btn"
+          href="https://docs.google.com/forms/d/e/1FAIpQLScBC4KVZxhfKdMpglddeO7tvyCEC4oBGnk2WjEzaqn6_clkNA/viewform?usp=publish-editor"
+          target="_blank"
+          rel="noopener">
+          Formulario
+        </a>
+
+        <div class="rsvp-hearts" aria-hidden="true">
+          <span>♡</span><span>♡</span><span>♡</span><span>♡</span><span>♡</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section reveal section-alt">
+      <div class="contact-card">
+        <p class="contact-script">Contacto</p>
+        <div class="contact-decor" aria-hidden="true"><span>✦</span></div>
+        <p class="contact-text">No dudes en escribirnos para lo que necesites.</p>
+
+        <div class="contact-whatsapp">
+          <a
+          class="wa-btn"
+          href="https://wa.me/34633289711?text=Hola%20Cristina%20😊%20tengo%20una%20duda%20sobre%20la%20boda"
+          target="_blank"
+          rel="noopener" >
+          WhatsApp Cristina
+          </a>
+
+           <a
+    class="wa-btn"
+    href="https://wa.me/34606043001?text=Hola%20Pablo%20😊%20tengo%20una%20duda%20sobre%20la%20boda"
+    target="_blank"
+    rel="noopener"
+  >
+    WhatsApp Pablo
+  </a>
+  </div>
+    </section>
+
+<!-- GRACIAS -->
+<section id="gracias" class="section reveal">
+  <div class="thanks-card">
+    <p class="thanks-script">Gracias</p>
+
+    <div class="thanks-frame">
+      <p>
+        Ya sabéis que vuestra presencia es el mejor regalo.<br>
+        Disfrutar cada momento con cada uno de vosotros nos llena de alegría.
+      </p>
+
+      <p>
+        Pero si queréis darnos un detalle, no os lo vamos a rechazar.<br>
+        Aquí tenéis nuestro número de cuenta:
+      </p>
+
+      <p class="thanks-iban" id="ibanText">ES························</p>
+
+      <button class="thanks-copy" type="button" id="copyIbanBtn">
+        Copiar IBAN
+      </button>
+
+      <p class="thanks-copied" id="copyIbanMsg" aria-live="polite"></p>
+    </div>
+
+</section>
+
+
+  <footer class="footer">
+    <p class="muted">Hecho con 💙 · <a class="footer-link" href="#top">Volver arriba</a></p>
+  </footer>
+
+  <script src="./main.js"></script>
+</body>
+</html>
